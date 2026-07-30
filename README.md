@@ -40,21 +40,13 @@ This project automates that first readiness pass while keeping the result inspec
 
 ## Architecture
 
-```text
-raw_process_notes
-        |
-        v
-draft_bpmn_brief
-        |
-        v
-review_bpmn_readiness
-        |
-        +-- approved -> END
-        |
-        +-- revise --> revise_bpmn_brief
-                         |
-                         v
-                  review_bpmn_readiness
+```mermaid
+flowchart TD
+    Start([raw_process_notes]) --> Draft[draft_bpmn_brief]
+    Draft --> Review[review_bpmn_readiness]
+    Review -->|approved| End([END])
+    Review -->|revise| Revise[revise_bpmn_brief]
+    Revise --> Review
 ```
 
 The workflow is implemented in [bpmn_readiness_workflow.py](./bpmn_readiness_workflow.py):
