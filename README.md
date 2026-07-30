@@ -42,7 +42,7 @@ This project automates that first readiness pass while keeping the result inspec
 
 ```mermaid
 flowchart TD
-    Start([raw_process_notes]) --> Draft[draft_bpmn_brief]
+    Start([START]) --> Draft[draft_bpmn_brief]
     Draft --> Review[review_bpmn_readiness]
     Review -->|approved| End([END])
     Review -->|revise| Revise[revise_bpmn_brief]
