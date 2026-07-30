@@ -5,6 +5,58 @@ build/
 dist/
 wheels/
 *.egg-info
+*.egg
+MANIFEST
 
 # Virtual environments
 .venv
+.env
+
+# Environment and local config
+.env.*
+!.env.example
+.envrc
+.streamlit/secrets.toml
+
+# Jupyter
+.ipynb_checkpoints/
+*.nbconvert.ipynb
+
+# Test and tooling caches
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.pyre/
+.pytype/
+.coverage
+htmlcov/
+
+# Logs and traces
+*.log
+logs/
+.langsmith/
+traces/
+
+# Local databases and temporary files
+*.sqlite
+*.sqlite3
+*.db
+*.tmp
+tmp/
+temp/
+
+# UV local cache
+.uv-cache/
+
+# Secrets and certificates
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

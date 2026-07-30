@@ -1,7 +1,16 @@
 [project]
 name = "bpmn-chat-evaluation"
 version = "0.1.0"
-description = "Add your description here"
+description = "LangGraph workflow for BPMN readiness evaluation with LLM feedback loops and persistence"
 readme = "README.md"
 requires-python = ">=3.14"
-dependencies = []
+dependencies = [
+    "ipykernel>=7.3.0",
+    "langchain-core>=1.4.0",
+    "langchain-openai>=1.4.1",
+    "langgraph>=1.2.10",
+    "openai>=2.50.0",
+    "pydantic>=2.13.4",
+    "python-dotenv>=1.2.1",
+    "streamlit>=1.60.0",
+]
